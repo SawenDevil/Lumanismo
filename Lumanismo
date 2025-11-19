@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confra Comissão e Faturamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="invitation-card">
+            <h1 class="title">Confra Comissão e Faturamento</h1>
+            
+            <p class="description">
+                Você está convidado para nossa confraternização especial! 
+                Venha celebrar conosco os resultados alcançados e fortalecer nossa equipe.
+            </p>
+            
+            <div class="event-details">
+                <div class="detail-item">
+                    <span class="icon">📅</span>
+                    <span class="text">Data a confirmar</span>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">🕐</span>
+                    <span class="text">Horário a confirmar</span>
+                </div>
+            </div>
+            
+            <div class="qr-section">
+                <h2 class="qr-title">Local do Evento</h2>
+                <div class="qr-container">
+                    <img 
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://www.google.com.br/maps/place/R.+Canind%C3%A9,+4+-+Nova+Cidade,+Manaus+-+AM,+69097-424/@-3.0272643,-59.9697044,19.79z/data=!4m6!3m5!1s0x926c197ca194ac97:0x18bb752cde459c8a!8m2!3d-3.0272641!4d-59.9694964!16s%2Fg%2F11c2xlsnzj?entry=ttu&g_ep=EgoyMDI1MTExNi4wIKXMDSoASAFQAw%3D%3D" 
+                        alt="QR Code para localização"
+                        class="qr-code"
+                    >
+                </div>
+                <p class="qr-instruction">Escaneie o QR Code para ver a localização</p>
+                <p class="address">R. Canindé, 4 - Nova Cidade<br>Manaus - AM, 69097-424</p>
+            </div>
+            
+            <div class="footer-message">
+                <p>Sua presença é muito importante para nós! ✨</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
